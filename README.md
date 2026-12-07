@@ -158,31 +158,31 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 The data models the API reads and writes.
 
-- [Moved to /providers/aemo/](https://apis.io/schemas/aemo/aemo-energy-account-detail-response-v4/)
-- [Moved to /providers/aemo/](https://apis.io/schemas/aemo/aemo-energy-account-list-response-v2/)
-- [Moved to /providers/aemo/](https://apis.io/schemas/aemo/aemo-energy-balance-list-response/)
-- [Moved to /providers/aemo/](https://apis.io/schemas/aemo/aemo-energy-balance-response/)
-- [Moved to /providers/aemo/](https://apis.io/schemas/aemo/aemo-energy-billing-list-response-v3/)
-- [Moved to /providers/aemo/](https://apis.io/schemas/aemo/aemo-energy-concessions-response/)
-- [Moved to /providers/aemo/](https://apis.io/schemas/aemo/aemo-energy-der-detail-response/)
-- [Moved to /providers/aemo/](https://apis.io/schemas/aemo/aemo-energy-der-list-response/)
-- [Moved to /providers/aemo/](https://apis.io/schemas/aemo/aemo-energy-invoice-list-response/)
-- [Moved to /providers/aemo/](https://apis.io/schemas/aemo/aemo-energy-payment-schedule-response/)
-- [Moved to /providers/aemo/](https://apis.io/schemas/aemo/aemo-energy-plan-list-response/)
-- [Moved to /providers/aemo/](https://apis.io/schemas/aemo/aemo-energy-plan-response-v3/)
-- [Moved to /providers/aemo/](https://apis.io/schemas/aemo/aemo-energy-service-point-detail-response-v2/)
-- [Moved to /providers/aemo/](https://apis.io/schemas/aemo/aemo-energy-service-point-list-response-v2/)
-- [Moved to /providers/aemo/](https://apis.io/schemas/aemo/aemo-energy-usage-list-response/)
-- [Moved to /providers/aemo/](https://apis.io/schemas/aemo/aemo-response-common-customer/)
-- [Moved to /providers/aemo/](https://apis.io/schemas/aemo/aemo-response-common-customer-detail-v2/)
-- [Moved to /providers/aemo/](https://apis.io/schemas/aemo/aemo-response-common-discovery-status/)
-- [Moved to /providers/aemo/](https://apis.io/schemas/aemo/aemo-response-discovery-outages-list/)
+- [EnergyAccountDetailResponseV4](https://apis.io/schemas/aemo/aemo-energy-account-detail-response-v4/)
+- [EnergyAccountListResponseV2](https://apis.io/schemas/aemo/aemo-energy-account-list-response-v2/)
+- [EnergyBalanceListResponse](https://apis.io/schemas/aemo/aemo-energy-balance-list-response/)
+- [EnergyBalanceResponse](https://apis.io/schemas/aemo/aemo-energy-balance-response/)
+- [EnergyBillingListResponseV3](https://apis.io/schemas/aemo/aemo-energy-billing-list-response-v3/)
+- [EnergyConcessionsResponse](https://apis.io/schemas/aemo/aemo-energy-concessions-response/)
+- [EnergyDerDetailResponse](https://apis.io/schemas/aemo/aemo-energy-der-detail-response/)
+- [EnergyDerListResponse](https://apis.io/schemas/aemo/aemo-energy-der-list-response/)
+- [EnergyInvoiceListResponse](https://apis.io/schemas/aemo/aemo-energy-invoice-list-response/)
+- [EnergyPaymentScheduleResponse](https://apis.io/schemas/aemo/aemo-energy-payment-schedule-response/)
+- [EnergyPlanListResponse](https://apis.io/schemas/aemo/aemo-energy-plan-list-response/)
+- [EnergyPlanResponseV3](https://apis.io/schemas/aemo/aemo-energy-plan-response-v3/)
+- [EnergyServicePointDetailResponseV2](https://apis.io/schemas/aemo/aemo-energy-service-point-detail-response-v2/)
+- [EnergyServicePointListResponseV2](https://apis.io/schemas/aemo/aemo-energy-service-point-list-response-v2/)
+- [EnergyUsageListResponse](https://apis.io/schemas/aemo/aemo-energy-usage-list-response/)
+- [ResponseCommonCustomer](https://apis.io/schemas/aemo/aemo-response-common-customer/)
+- [ResponseCommonCustomerDetailV2](https://apis.io/schemas/aemo/aemo-response-common-customer-detail-v2/)
+- [ResponseCommonDiscoveryStatus](https://apis.io/schemas/aemo/aemo-response-common-discovery-status/)
+- [ResponseDiscoveryOutagesList](https://apis.io/schemas/aemo/aemo-response-discovery-outages-list/)
 
 #### JSON-LD (1)
 
 Linked-data contexts for the provider's vocabulary.
 
-- [Moved to /providers/aemo/](https://apis.io/jsonld/aemo/aemo-context/)
+- [Aemo Context](https://apis.io/jsonld/aemo/aemo-context/)
 
 #### Collections (76)
 
@@ -266,12 +266,6 @@ The permissions the API asks for.
 
 - [AEMO Scopes](https://apis.io/scopes/aemo/aemo-scopes/)
 
-#### Plans and pricing (1)
-
-Published plans, tiers and prices.
-
-- [Moved to /providers/aemo/](https://apis.io/plans/aemo/aemo-plans-pricing/)
-
 #### Rate limits (1)
 
 Published request limits.
@@ -297,18 +291,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 54.8** — strong · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 54.3** — strong · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
 | Contract quality | 50.5 |
-| Contract governance | 33.3 |
-| Operational transparency | 47.6 |
+| Contract governance | 19.7 |
+| Operational transparency | 52.6 |
 | Developer ergonomics | 70.8 |
-| Access clarity | 31.9 |
+| Access clarity | 34.2 |
 
-**Agent readiness 38.4** — agent-ready
+**Agent readiness 39.2** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -333,10 +327,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | mostly (partial credit) |
-| MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
 **Regulatory alignment 39.3** — Energy & Utilities
 
